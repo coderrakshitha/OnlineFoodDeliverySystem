@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FoodHub Login</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#0f766e);
+    padding:20px;
+}
+
+.container{
+    width:550px;
+    max-width:95%;
+    background:white;
+    padding:40px 45px;
+    border-radius:22px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.25);
+}
+
+.logo{
+    text-align:center;
+    font-size:40px;
+    font-weight:bold;
+    color:#0f766e;
+    margin-bottom:10px;
+}
+
+.heading{
+    text-align:center;
+    color:#1e293b;
+    margin-bottom:10px;
+    font-size:30px;
+    font-weight:700;
+}
+
+.sub-heading{
+    text-align:center;
+    color:#64748b;
+    margin-bottom:30px;
+    font-size:15px;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    color:#334155;
+    font-weight:600;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:1px solid #cbd5e1;
+    border-radius:12px;
+    font-size:15px;
+    outline:none;
+    background:#f8fafc;
+    transition:0.3s;
+}
+
+input:focus{
+    border-color:#0f766e;
+    box-shadow:0 0 10px rgba(15,118,110,0.25);
+    background:white;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+    font-size:14px;
+}
+
+.options a{
+    text-decoration:none;
+    color:#0f766e;
+    font-weight:600;
+}
+
+.options a:hover{
+    text-decoration:underline;
+}
+
+.login-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#0f766e,#14b8a6);
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(15,118,110,0.35);
+}
+
+.register-link{
+    text-align:center;
+    margin-top:25px;
+    color:#64748b;
+}
+
+.register-link a{
+    text-decoration:none;
+    color:#0f766e;
+    font-weight:bold;
+}
+
+.register-link a:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:600px){
+
+    .container{
+        width:100%;
+        padding:30px;
+    }
+
+    .heading{
+        font-size:26px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">🍔 FoodHub</div>
+
+    <h2 class="heading">Welcome Back</h2>
+
+    <p class="sub-heading">
+        Login to continue ordering your favorite food
+    </p>
+
+    <form action="LoginServlet" method="post">
+
+        <div class="form-group">
+            <label>Username or Email</label>
+            <input type="text"
+                   name="usernameOrEmail"
+                   placeholder="Enter Username or Email"
+                   required>
+        </div>
+
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password"
+                   name="password"
+                   placeholder="Enter Password"
+                   required>
+        </div>
+
+        <div class="options">
+            <label>
+                <input type="checkbox">
+                Remember Me
+            </label>
+
+            <a href="#">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="login-btn">
+            Login
+        </button>
+
+    </form>
+
+    <div class="register-link">
+        Don't have an account?
+        <a href="register.html">Register Here</a>
+    </div>
+
+</div>
+
+</body>
+</html>
